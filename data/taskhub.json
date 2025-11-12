@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Demo User",
+      "email": "demo@taskhub.dev",
+      "password": "demo"
+    },
+    {
+      "id": "1d5f452c-f503-42e8-b0ae-50171fa09f8f",
+      "name": "loh",
+      "email": "loh",
+      "password": "loh"
+    }
+  ],
+  "tokens": [
+    {
+      "token": "5425f794-eccd-4624-8047-bf10fe378d9b",
+      "userId": "1d5f452c-f503-42e8-b0ae-50171fa09f8f"
+    },
+    {
+      "token": "074f9b83-f4a3-4f79-8673-c7f6dec32b9f",
+      "userId": "1d5f452c-f503-42e8-b0ae-50171fa09f8f"
+    },
+    {
+      "token": "6520c6f6-d205-4e95-b0f1-78a2aa05fef2",
+      "userId": "1d5f452c-f503-42e8-b0ae-50171fa09f8f"
+    }
+  ],
+  "boards": [
+    {
+      "id": "b1",
+      "title": "Demo Board",
+      "createdAt": 1762921625217,
+      "ownerId": "u1"
+    },
+    {
+      "id": "3fab4357-785e-4eda-af69-893761af285d",
+      "title": "droch",
+      "createdAt": 1762921784109,
+      "ownerId": "1d5f452c-f503-42e8-b0ae-50171fa09f8f"
+    }
+  ],
+  "columns": [
+    {
+      "id": "c1",
+      "boardId": "b1",
+      "title": "To Do",
+      "order": 0
+    },
+    {
+      "id": "c2",
+      "boardId": "b1",
+      "title": "In Progress",
+      "order": 1
+    },
+    {
+      "id": "c3",
+      "boardId": "b1",
+      "title": "Done",
+      "order": 2
+    },
+    {
+      "id": "747c77fb-214e-4131-9ddb-bc974cb584cc",
+      "boardId": "3fab4357-785e-4eda-af69-893761af285d",
+      "title": "To Do",
+      "order": 0
+    },
+    {
+      "id": "2a3937c4-8245-427e-b955-554b99a8d69b",
+      "boardId": "3fab4357-785e-4eda-af69-893761af285d",
+      "title": "In Progress",
+      "order": 1
+    },
+    {
+      "id": "2e922d97-7b8c-4135-93f6-a187004c85c8",
+      "boardId": "3fab4357-785e-4eda-af69-893761af285d",
+      "title": "Done",
+      "order": 2
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "columnId": "c1",
+      "title": "Set up project",
+      "description": "Initialize repo and install deps",
+      "priority": "medium",
+      "deadline": null,
+      "createdAt": 1762921625217
+    },
+    {
+      "id": "t2",
+      "columnId": "c2",
+      "title": "Build auth form",
+      "description": "Email/password + validation",
+      "priority": "high",
+      "deadline": null,
+      "createdAt": 1762921625217
+    }
+  ]
+}
