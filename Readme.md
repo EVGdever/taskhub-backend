@@ -28,6 +28,6 @@ docker run --rm -p 5000:5000 ^
 ```
 
 ### Проверка:
-Swagger UI: http://localhost:5000/api/docs
-OpenAPI JSON: http://localhost:5000/api/openapi.json
+Swagger UI: http://localhost:5000/api/docs  
+OpenAPI JSON: http://localhost:5000/api/openapi.json  
 Health: GET http://localhost:5000/api/health → вернёт путь к БД
